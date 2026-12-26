@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1089-duplicate-zeros](https://github.com/timilehi2006-cloud/Timi/tree/master/1089-duplicate-zeros) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/timilehi2006-cloud/Timi/tree/master/1346-check-if-n-and-its-double-exist) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/timilehi2006-cloud/Timi/tree/master/2011-final-value-of-variable-after-performing-operations) |
+| [3644-maximum-k-to-sort-a-permutation](https://github.com/timilehi2006-cloud/Timi/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/timilehi2006-cloud/Timi/tree/master/3942-minimum-operations-to-sort-a-permutation) |
 ## String
 |  |
@@ -110,4 +111,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/timilehi2006-cloud/Timi/tree/master/0004-median-of-two-sorted-arrays) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/timilehi2006-cloud/Timi/tree/master/1346-check-if-n-and-its-double-exist) |
+## Bit Manipulation
+|  |
+| ------- |
+| [3644-maximum-k-to-sort-a-permutation](https://github.com/timilehi2006-cloud/Timi/tree/master/3644-maximum-k-to-sort-a-permutation) |
 <!---LeetCode Topics End-->
