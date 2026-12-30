@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0007-reverse-integer](https://github.com/timilehi2006-cloud/Timi/tree/master/0007-reverse-integer) |
+| [0012-integer-to-roman](https://github.com/timilehi2006-cloud/Timi/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/timilehi2006-cloud/Timi/tree/master/0013-roman-to-integer) |
 | [0189-rotate-array](https://github.com/timilehi2006-cloud/Timi/tree/master/0189-rotate-array) |
 | [1492-the-kth-factor-of-n](https://github.com/timilehi2006-cloud/Timi/tree/master/1492-the-kth-factor-of-n) |
@@ -37,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0012-integer-to-roman](https://github.com/timilehi2006-cloud/Timi/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/timilehi2006-cloud/Timi/tree/master/0013-roman-to-integer) |
 | [0151-reverse-words-in-a-string](https://github.com/timilehi2006-cloud/Timi/tree/master/0151-reverse-words-in-a-string) |
 | [0821-shortest-distance-to-a-character](https://github.com/timilehi2006-cloud/Timi/tree/master/0821-shortest-distance-to-a-character) |
@@ -88,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0012-integer-to-roman](https://github.com/timilehi2006-cloud/Timi/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/timilehi2006-cloud/Timi/tree/master/0013-roman-to-integer) |
 | [0169-majority-element](https://github.com/timilehi2006-cloud/Timi/tree/master/0169-majority-element) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/timilehi2006-cloud/Timi/tree/master/1346-check-if-n-and-its-double-exist) |
